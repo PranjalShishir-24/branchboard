@@ -67,22 +67,59 @@ def refresh():
     old=state.get(n,dict(rows=[],at=0));state[n]=dict(old,ok=False)
    tmp=Path('boards.tmp');tmp.write_text(json.dumps(state),'utf8');tmp.replace(cache)
  busy=False
-def portals():
- from datetime import datetime
+PORTAL_DOMAINS={
+ 'LinkedIn':('linkedin.com',), 'Internshala':('internshala.com',),
+ 'Naukri':('naukri.com',), 'Indeed':('indeed.com', 'indeed.co.in'),
+ 'Unstop':('unstop.com',), 'Glassdoor':('glassdoor.co.in','glassdoor.com'),
+ 'Foundit':('foundit.in',), 'Wellfound':('wellfound.com',),
+}
+def portals(now=None):
+ from datetime import datetime, timezone, timedelta
+ now=int(time.time()) if now is None else now
+ def stamp(value):
+  if not value:return 0
+  parsed=datetime.fromisoformat(value)
+  return int((parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone(timedelta(hours=5,minutes=30)))).timestamp())
  rows={}
  for item in json.loads(Path('openings.json').read_text('utf8')):
   try:
+   source=item['source']
    u=item['url']
-   host=url.urlparse(u).hostname or ''
-   if not u.startswith('https://') or not any(host==domain or host.endswith('.'+domain) for domain in ['linkedin.com','indeed.com','internshala.com','unstop.com','glassdoor.co.in','glassdoor.com','foundit.in','naukri.com','wellfound.com']):continue
-   expiry=datetime.fromisoformat(item['expires']).timestamp()
-   if expiry<=time.time():continue
-   found=int(datetime.fromisoformat(item['found']+'T00:00:00+05:30').timestamp())
-   t=item['title']
-   rows[u]=[t,item['location'],u,classify(t),item['internship'],item['company'],found,item['source'],int(expiry)]
-  except (TypeError,ValueError,KeyError):continue
+   parts=url.urlsplit(u)
+   host=parts.hostname or ''
+   if parts.scheme!='https' or parts.username or parts.password or parts.port or not parts.path.strip('/'):continue
+   if not any(host==d or host.endswith('.'+d) for d in PORTAL_DOMAINS.get(source,())):continue
+   # Accept original detail pages, never catalogue/index pages.
+   detail={
+    'LinkedIn':r'^/jobs/view/(?:[^/]+-)?[0-9]+/?$',
+    'Internshala':r'^/(?:internship|job)/detail/[^/]+/?$',
+    'Naukri':r'^/job-listings-[^/]+/?$',
+    'Indeed':r'^/(?:viewjob|rc/clk)/?$',
+    'Unstop':r'^/(?:jobs|internships)/[^/]+-[0-9]+/?$',
+    'Glassdoor':r'^/job-listing/[^/]+[.]htm/?$',
+    'Foundit':r'^/job/[^/]+-[0-9]+/?$',
+    'Wellfound':r'^/jobs/[0-9]+(?:-[^/]+)?/?$',
+   }
+   if not re.match(detail[source],parts.path,re.I):continue
+   query=url.parse_qs(parts.query)
+   if source=='Indeed' and not re.fullmatch(r'[a-fA-F0-9]{16}',query.get('jk',[''])[0]):continue
+   if source=='Glassdoor' and not (query.get('jobListingId') or query.get('jl')):continue
+   keep={'Indeed':'jk','Glassdoor':'jobListingId' if query.get('jobListingId') else 'jl'}.get(source)
+   canonical=url.urlunsplit(('https',host,parts.path.rstrip('/'),url.urlencode({keep:query[keep][0]}) if keep else '',''))
+   found,expiry,posted=stamp(item['found']),stamp(item['expires']),stamp(item.get('posted'))
+   if expiry<=now or not 0<found<=now or posted>now:continue
+   t,n,l=(str(item[k]).strip() for k in ('title','company','location'))
+   if not t or not n or not l or not isinstance(item['internship'],bool):continue
+   branch=classify(t+' '+str(item.get('discipline','')))
+   if not branch:continue
+   # One record per original opening even if tracking parameters or host aliases differ.
+   slug=parts.path.rstrip('/').rsplit('/',1)[-1]
+   key=(source,query[keep][0] if keep else slug.rsplit('-',1)[-1] if source in ('LinkedIn','Unstop','Foundit','Naukri') else slug.split('-',1)[0] if source=='Wellfound' else slug)
+   if key in rows and rows[key][6]<=found:continue
+   rows[key]=[t,l,canonical,branch,item['internship'],n,found,source,expiry,posted]
+  except (TypeError,ValueError,KeyError,AttributeError):continue
  print('External openings:',len(rows))
- return sorted(rows.values(),key=lambda r:-r[6])
+ return sorted(rows.values(),key=lambda r:(-(r[9] or r[6]),r[0].casefold()))
 
 def publish():
  boards={n:v for n,v in state.items() if n in feeds and time.time()-v['at']<86400}

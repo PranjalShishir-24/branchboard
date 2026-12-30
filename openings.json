@@ -168,5 +168,82 @@
     "internship": true,
     "found": "2026-12-30",
     "expires": "2027-01-06T00:00:00+05:30"
+  },
+  {
+    "source": "Indeed",
+    "title": "Intern",
+    "company": "CSC (Corporation Service Company)",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://in.indeed.com/viewjob?jk=ba8c16fe54719009",
+    "internship": true,
+    "discipline": "software engineering",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Foundit",
+    "title": "SDE1 / SDE2, Mobile Developer (Flutter)",
+    "company": "EMotorad",
+    "location": "Gurugram, India",
+    "url": "https://www.foundit.in/job/sde1-sde2-mobile-developer-flutter-emotorad-gurugram-70331807",
+    "internship": false,
+    "discipline": "mobile engineer",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Foundit",
+    "title": "Mechanical Engineer Intern",
+    "company": "Novixpert Tech Inc.",
+    "location": "Jaipur, India",
+    "url": "https://www.foundit.in/job/mechanical-engineer-intern-novixpert-tech-inc-jaipur-70442196",
+    "internship": true,
+    "discipline": "",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Foundit",
+    "title": "Electronics Design Engineer Intern",
+    "company": "Novixpert Tech Inc.",
+    "location": "Jaipur, India",
+    "url": "https://www.foundit.in/job/electronics-design-engineer-intern-novixpert-tech-inc-jaipur-70139435",
+    "internship": true,
+    "discipline": "",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Intern (Software Engineer)",
+    "company": "Curriculum Associates",
+    "location": "Bengaluru, India",
+    "url": "https://www.glassdoor.co.in/job-listing/intern-software-engineer-curriculum-associates-JV_IC2940587_KO0,24_KE25,46.htm?jl=1010358442938",
+    "internship": true,
+    "discipline": "",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Electronics Engineering Intern – ISEE1225",
+    "company": "Edall Systems",
+    "location": "Bengaluru, India",
+    "url": "https://www.glassdoor.co.in/job-listing/electronics-engineering-intern-isee1225-edall-systems-JV_IC2940587_KO0,39_KE40,53.htm?jl=1009995717589",
+    "internship": true,
+    "discipline": "",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
+  },
+  {
+    "source": "Wellfound",
+    "title": "Embedded Systems Intern",
+    "company": "Atomcrest",
+    "location": "Ahmedabad, India",
+    "url": "https://wellfound.com/jobs/5434367-embedded-systems-intern",
+    "internship": true,
+    "discipline": "",
+    "found": "2026-12-30T06:12:08+00:00",
+    "expires": "2027-01-06T06:12:08+00:00"
   }
 ]
