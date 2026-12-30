@@ -69,33 +69,19 @@ def refresh():
  busy=False
 def portals():
  from datetime import datetime
- def stamp(v):
-  try:return int(datetime.fromisoformat(str(v).replace('Z','+00:00')).timestamp())
-  except (ValueError,OverflowError):return 0
  rows={}
- for kind in ['internships','jobs']:
-  for page in range(1,4):
-   time.sleep(1)
-   try:
-    items=get(f'https://unstop.com/api/public/opportunity/search-result?opportunity={kind}&oppstatus=open&sort=recent&per_page=30&page={page}')['data']['data']
-    if not items:break
-    for j in items:
-     t=j.get('title') or ''
-     u=url.urljoin('https://unstop.com/',j.get('seo_url') or '')
-     if not t or not u.startswith(('https://unstop.com/jobs/','https://unstop.com/internships/')):continue
-     deadline=stamp(j.get('end_date'))
-     if deadline and deadline<time.time():continue
-     org=(j.get('organisation') or {}).get('name') or 'Unstop'
-     detail=j.get('jobDetail') or j.get('job_detail') or {}
-     loc=detail.get('locations') or j.get('locations') or []
-     if isinstance(loc,list):loc=', '.join(str(x.get('city') or x.get('name') or '') if isinstance(x,dict) else str(x) for x in loc)
-     if detail.get('work_type') in ['wfh','work_from_home','remote']:loc='Remote'
-     posted=stamp(j.get('publish_date') or j.get('created_at') or j.get('start_date'))
-     rows[u]=[t,str(loc or 'Location unspecified'),u,classify(t),kind=='internships',org,posted,'Unstop']
-    print(kind,page,len(items),len(rows))
-   except Exception as ex:
-    print(kind,type(ex).__name__,str(ex)[:100])
-    break
+ for item in json.loads(Path('openings.json').read_text('utf8')):
+  try:
+   u=item['url']
+   host=url.urlparse(u).hostname or ''
+   if not u.startswith('https://') or not any(host==domain or host.endswith('.'+domain) for domain in ['linkedin.com','indeed.com','internshala.com','unstop.com','glassdoor.co.in','glassdoor.com','foundit.in','naukri.com','wellfound.com']):continue
+   expiry=datetime.fromisoformat(item['expires']).timestamp()
+   if expiry<=time.time():continue
+   found=int(datetime.fromisoformat(item['found']+'T00:00:00+05:30').timestamp())
+   t=item['title']
+   rows[u]=[t,item['location'],u,classify(t),item['internship'],item['company'],found,item['source'],int(expiry)]
+  except (TypeError,ValueError,KeyError):continue
+ print('External openings:',len(rows))
  return sorted(rows.values(),key=lambda r:-r[6])
 
 def publish():
