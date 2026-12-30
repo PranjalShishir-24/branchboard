@@ -3,7 +3,7 @@
 *{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#142644;font:14px system-ui}header,main{max-width:1210px;padding:18px 4%;margin:auto}header,.row,nav,article>div,form{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row,article>div{justify-content:space-between}header{padding-bottom:2px}strong{font-size:24px;letter-spacing:-1px}strong span,a{color:#305de4}button,input,select,a{font:inherit;border:none;border-radius:9px;padding:11px 14px;background:white;color:inherit;min-width:0}button,a{cursor:pointer;font-weight:600}button:hover,a:hover,.on{background:#315ce8;color:white}a{text-decoration:none;color:#305de4;display:inline-block}section{background:radial-gradient(circle at 94% 0,#3769c4,transparent 45%),#102650;color:white;border-radius:20px;padding:32px}h1{font-size:clamp(26px,4vw,42px);letter-spacing:-1.5px;margin:9px 0 22px}h1 em{color:#99c2ff;font-style:normal}section small{letter-spacing:2px;color:#c2d7ff}form{color:#243756}input{flex:1;min-width:150px}#status{margin-top:16px;color:#d1dffc;font-size:13px}.layout{display:grid;grid-template-columns:230px 1fr;gap:20px;margin-top:24px}aside,article,details{background:white;border:1px solid #e0e6ef;border-radius:16px;padding:16px}aside{align-self:start}aside button{display:flex;width:100%;justify-content:space-between;text-align:left;padding:11px 7px;font-size:13px}aside b{display:block;padding:8px 6px 16px}aside span{opacity:.65}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin:15px 0}article{display:flex;flex-direction:column;padding:20px}article b{text-transform:capitalize}article h3{margin:10px 0;font-size:18px;overflow-wrap:anywhere}article p,small,#count,details{color:#64748b;font-size:13px;line-height:1.6}article p{margin:0 0 14px}article footer{margin-top:auto}article span{display:inline-block;background:#edf2ff;color:#3154ac;font-size:12px;padding:5px 8px;border-radius:6px;margin:3px 4px 3px 0}article .intern{color:#097558;background:#def8ed}article a{padding:10px 0}article a:hover{background:white;color:#133da6;text-decoration:underline}article button{font-size:20px;padding:3px 9px}i{background:#edf2ff;color:#305de4;padding:9px;border-radius:9px;font-style:normal;margin-right:9px}details{margin:15px 0}summary{cursor:pointer;font-weight:600;color:#233963}#links{margin:14px 0;display:flex;gap:6px;flex-wrap:wrap}#links a{font-size:14px}#links article{flex:1 1 185px}#mobile{display:none}#more{display:block;margin:12px auto}#more[hidden]{display:none}#sources{max-height:240px;overflow:auto}#sources div{padding:6px;border-bottom:1px solid #edf0f4}
 @media(max-width:760px){aside{display:none}.layout{display:block}#mobile{display:block;width:100%;margin-bottom:12px}section{padding:22px}input{width:100%;flex:auto}nav{gap:4px}button,select{padding:10px;font-size:13px}}
 body.external aside span,body.external #status,body.external details,body.external #company{display:none}
-#outside{line-height:1.55;margin-top:24px}#hint,#coverage{color:#526380}#coverage{margin:10px 0 4px}#externalFilters{display:flex;flex-wrap:wrap;gap:10px}#externalFilters label{display:flex;align-items:center;gap:6px}#portalSync{font-size:13px}#other.on{background:#305de4;color:white}
+#outside{line-height:1.55;margin-top:24px}#hint,#coverage,#scopeNotice{color:#526380}#scopeNotice{font-size:13px;line-height:1.55;margin:6px 0 12px}#coverage{margin:10px 0 4px}#externalFilters{display:flex;flex-wrap:wrap;gap:10px}#externalFilters label{display:flex;align-items:center;gap:6px}#portalSync{font-size:13px}#other.on{background:#305de4;color:white}
 </style>
 <header><strong>◈ Branch<span>Board</span></strong><nav><button id=all class=on>Explore</button><button id=other>Other websites</button><button id=saved>Saved</button></nav></header>
 <main><section><small>ENGINEERING CAREERS</small><h1>Find your next <em>opportunity.</em></h1>
@@ -12,7 +12,7 @@ body.external aside span,body.external #status,body.external details,body.extern
 <div class=layout><aside><b>Engineering branches</b><div id=branches></div></aside><div>
 <select id=mobile aria-label=Branch></select><div class=row><nav id=tabs><button class=on>All</button><button>Internships</button><button>Jobs</button></nav><button id=reset>Clear filters</button></div>
 <div id=outside hidden><h2>Latest jobs and internships</h2><p>Browse public listings here, then open the original listing to apply. This is a selection, not a complete copy of each job board.</p><div id=externalFilters><label>Source <select id=portalSource aria-label="Job board"></select></label><label>Date <select id=period aria-label="Date range"><option value="">Any time</option><option value=d>Past 24 hours</option><option value=w>Past week</option></select></label><label>Date based on <select id=dateMode aria-label="Date basis"><option value=found>First added</option><option value=posted>Posted date</option></select></label></div><p id=hint></p><p id=coverage aria-live=polite></p></div>
-<p id=count></p><div id=grid></div><button id=more class=on>Show more</button><div id=extras hidden><h2>Search more websites</h2><p>Use these optional searches for more results. Search engine date filters can differ from posting dates.</p><div id=links></div></div></div></div></main>
+<p id=count aria-live=polite></p><p id=scopeNotice hidden></p><div id=grid></div><button id=more class=on>Show more</button><div id=extras hidden><h2>Search more websites</h2><p>Use these optional searches for more results. Search engine date filters can differ from posting dates.</p><div id=links></div></div></div></div></main>
 <script>
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
 let portals=[],checked=0,external=false,jobs=[],branches=[],branch='All branches',type='All',only=false,limit=24,saved=new Set()
@@ -27,17 +27,23 @@ $('outside').hidden=$('extras').hidden=!external
 $('other').classList.toggle('on',external)
 
 let r=$('region').value,q=$('q').value.toLowerCase().trim(),c=$('company').value
-let list=(only?jobs.concat(portals):jobs).filter(([t,l,u,b,i,n])=>(!only||saved.has(u))&&(!c||c===n)&&(type==='All'||i===(type==='Internships'))&&(r==='Worldwide'||(r==='India'?india.test(l):r==='Remote'?/remote/i.test(l):l.startsWith('Alert')))&&q.split(/\s+/).every(w=>[n,t,l,...b].join(' ').toLowerCase().includes(w)))
+const now=Date.now()/1000,livePortals=portals.filter(j=>j[8]>now)
+const includePortalInterns=!external&&!only&&type==='Internships'&&!c
+const compareBranches=(rows,b)=>rows.filter(j=>b==='All branches'||j[3].includes(b))
+const seen=new Set()
+const searchable=only?jobs.concat(livePortals):includePortalInterns?jobs.concat(livePortals.filter(j=>j[4])):jobs
+let list=searchable.filter(([t,l,u,b,i,n])=>(!only||saved.has(u))&&(!c||c===n)&&(type==='All'||i===(type==='Internships'))&&(r==='Worldwide'||(r==='India'?india.test(l):r==='Remote'?/remote/i.test(l):l.startsWith('Alert')))&&q.split(/\s+/).every(w=>[n,t,l,...b].join(' ').toLowerCase().includes(w))).filter(j=>!seen.has(j[2])&&seen.add(j[2]))
+$('scopeNotice').hidden=true
 $('saved').textContent='Saved · '+saved.size
 $('saved').classList.toggle('on',only);$('all').classList.toggle('on',!only&&!external)
 for(let a of $('tabs').children)a.classList.toggle('on',a.textContent===type)
 $('branches').innerHTML=branches.map((b,i)=>'<button data-i="'+i+'" class="'+(branch===b?'on':'')+'">'+esc(b)+'<span>'+(i?list.filter(j=>j[3].includes(b)).length:list.length)+'</span></button>').join('')
 $('mobile').value=branch
 if(external){
- const period=$('period').value, e=encodeURIComponent, sourceFilter=$('portalSource').value, dateMode=$('dateMode').value, now=Date.now()/1000
+ const period=$('period').value, e=encodeURIComponent, sourceFilter=$('portalSource').value, dateMode=$('dateMode').value
  const term=[q,branch==='All branches'?(q?'':'engineering'):branch,type==='Internships'?'internship':type==='Jobs'?'jobs':''].filter(Boolean).join(' ')
  const loc=r==='Worldwide'?'':r
- const live=portals.filter(j=>j[8]>now)
+ const live=livePortals
  $('hint').textContent=dateMode==='posted'?'Date filters use the source’s posting date. Listings without a confirmed posting date are excluded when a time range is selected.':'Date filters use when BranchBoard first added each listing, not when the employer posted it.'
  function matches([t,l,u,b,i,n,p,source,expiry,posted]){
   const when=dateMode==='posted'?posted:p
@@ -62,10 +68,15 @@ if(external){
  return '<article><h3>'+name+'</h3><p>'+domain+'</p><footer><a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+(direct?'Search '+name:'Search '+name+' via Google')+' ↗</a></footer></article>'
  }).join('')
 }else{
-if(branch!==branches[0])list=list.filter(j=>j[3].includes(branch))
+list=compareBranches(list,branch)
+if(includePortalInterns){
+ const externalCount=list.filter(j=>j[7]).length
+ $('scopeNotice').hidden=false
+ $('scopeNotice').textContent='Internships include company career feeds and public job-board listings. '+(list.length?(list.length-externalCount)+' from company feeds · '+externalCount+' from other websites.':'Only listings that match your filters are shown.')
+}
 $('count').textContent=list.length+' matches · '+branch+' · '+list.filter(j=>j[4]).length+' internships / training roles'
 }
-$('grid').innerHTML=list.slice(0,limit).map(([t,l,u,b,i,n,p,source,expiry,posted])=>`<article><div><b><i>${esc(n.slice(0,2).toUpperCase())}</i>${esc(n)}</b><button aria-label="Save listing" data-url="${esc(u)}">${saved.has(u)?'★':'☆'}</button></div><h3>${esc(t)}</h3><p>⌖ ${esc(l)}</p>${source?`<p>${esc(source)} · ${posted?"Posted "+new Date(posted*1000).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short"}):p?"Added "+new Date(p*1000).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short"}):"Date unavailable"}</p>`:""}<footer><span class="${i?'intern':''}">${i?'Intern / trainee':'Job'}</span>${b.map(x=>'<span>'+esc(x)+'</span>').join('')}<br><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">View opening ↗</a></footer></article>`).join('')||(external?'<article>No matching external listings. Adjust the filters or search the original sites below.</article>':'<article>No matches. Try Worldwide or clear filters.</article>')
+$('grid').innerHTML=list.slice(0,limit).map(([t,l,u,b,i,n,p,source,expiry,posted])=>`<article><div><b><i>${esc(n.slice(0,2).toUpperCase())}</i>${esc(n)}</b><button aria-label="Save listing" data-url="${esc(u)}">${saved.has(u)?'★':'☆'}</button></div><h3>${esc(t)}</h3><p>⌖ ${esc(l)}</p>${source?`<p>${esc(source)} · ${posted?"Posted "+new Date(posted*1000).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short"}):p?"Added "+new Date(p*1000).toLocaleDateString("en-IN",{timeZone:"Asia/Kolkata",day:"numeric",month:"short"}):"Date unavailable"}</p>`:""}<footer><span class="${i?'intern':''}">${i?'Intern / trainee':'Job'}</span>${b.map(x=>'<span>'+esc(x)+'</span>').join('')}<br><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">View opening ↗</a></footer></article>`).join('')||(external&&$('period').value&&$('dateMode').value==='posted'?'<article>No matches with a confirmed posting date. <button id=showFound type=button>Use first-added dates</button></article>':external?'<article>No matching external listings. Adjust the filters or search the original sites below.</article>':type==='Internships'&&!only&&c?'<article>No internships from this company match your filters. <button id=allInternSources type=button>Show all sources</button></article>':type==='Internships'&&!only?'<article>No internships match your current filters. <button id=otherInternSources type=button>Browse other websites</button></article>':'<article>No matches. Try Worldwide or clear filters.</article>')
 $('more').hidden=list.length<=limit
 }
 function render(d){
@@ -83,7 +94,11 @@ draw()
 }
 async function load(){try{let d=await(await fetch('./jobs.json',{cache:'no-store'})).json();render(d);setTimeout(load,d.busy?8000:60000)}catch{$('status').textContent='Server disconnected. Retrying in 15 seconds.';setTimeout(load,15000)}}
 function update(){limit=24;draw()}
-$('grid').onclick=e=>{let u=e.target.dataset.url;if(!u)return;saved.has(u)?saved.delete(u):saved.add(u);try{localStorage.bb=JSON.stringify([...saved])}catch{}draw()}
+$('grid').onclick=e=>{
+if(e.target.id==='showFound'){$('dateMode').value='found';update();return}
+if(e.target.id==='allInternSources'){$('company').value='';update();return}
+if(e.target.id==='otherInternSources'){external=true;only=false;update();return}
+let u=e.target.dataset.url;if(!u)return;saved.has(u)?saved.delete(u):saved.add(u);try{localStorage.bb=JSON.stringify([...saved])}catch{}draw()}
 $('branches').onclick=e=>{let a=e.target.closest('button');if(a){branch=branches[a.dataset.i];update()}}
 $('mobile').onchange=e=>{branch=e.target.value;update()}
 $('tabs').onclick=e=>{if(e.target.tagName==='BUTTON'){type=e.target.textContent;update()}}
