@@ -100,26 +100,6 @@
     "expires": "2027-01-06T00:00:00+05:30"
   },
   {
-    "title": "AI Engineer",
-    "company": "ShopNavi",
-    "location": "Bengaluru · Remote, India",
-    "url": "https://wellfound.com/jobs/5431644-ai-engineer",
-    "source": "Wellfound",
-    "internship": false,
-    "found": "2026-12-30",
-    "expires": "2027-01-06T00:00:00+05:30"
-  },
-  {
-    "title": "Engineer Intern- Winter Launchpad Programme 2026",
-    "company": "ExlAthena",
-    "location": "Pune City, Maharashtra, India",
-    "url": "https://in.linkedin.com/jobs/view/engineer-intern-winter-launchpad-programme-2026-at-exlathena-4504259287",
-    "source": "LinkedIn",
-    "internship": true,
-    "found": "2026-12-30",
-    "expires": "2027-01-06T00:00:00+05:30"
-  },
-  {
     "title": "Software Engineer Intern",
     "company": "Krishaa Tech Innovations",
     "location": "Greater Ahmedabad Area, India",
@@ -274,17 +254,6 @@
   },
   {
     "source": "LinkedIn",
-    "title": "Civil Engineering Intern",
-    "company": "Willow Estimating & Construction Co. (WECC)",
-    "location": "Gorakhpur, Uttar Pradesh, India",
-    "url": "https://in.linkedin.com/jobs/view/civil-engineering-intern-at-willow-estimating-construction-co-wecc-4504605295",
-    "internship": true,
-    "discipline": "civil engineering",
-    "found": "2026-12-31",
-    "expires": "2027-01-07T00:00:00+05:30"
-  },
-  {
-    "source": "LinkedIn",
     "title": "Graduate Engineer Trainee",
     "company": "Pentair",
     "location": "Salcette, Goa, India",
@@ -317,17 +286,6 @@
     "expires": "2027-01-07T00:00:00+05:30"
   },
   {
-    "source": "LinkedIn",
-    "title": "Electrical Design Engineer",
-    "company": "JIVO Energy",
-    "location": "Gurugram, Haryana, India",
-    "url": "https://in.linkedin.com/jobs/view/electrical-design-engineer-at-jivo-energy-4504438523",
-    "internship": false,
-    "discipline": "electrical engineering",
-    "found": "2026-12-31",
-    "expires": "2027-01-07T00:00:00+05:30"
-  },
-  {
     "source": "Wellfound",
     "title": "Embedded Hardware Intern (EV Electronics)",
     "company": "Arys Garage",
@@ -340,21 +298,10 @@
   },
   {
     "source": "Wellfound",
-    "title": "Software Engineer Intern",
-    "company": "Ideactra Technologies",
-    "location": "Remote (New Delhi), India",
-    "url": "https://wellfound.com/jobs/5434418-software-engineer-intern",
-    "internship": true,
-    "discipline": "software engineering",
-    "found": "2026-12-31",
-    "expires": "2027-01-07T00:00:00+05:30"
-  },
-  {
-    "source": "Wellfound",
-    "title": "Software Engineers",
+    "title": "Software Engineer",
     "company": "Vested Finance",
     "location": "Remote (Ahmedabad, Mumbai or Gandhinagar), India",
-    "url": "https://wellfound.com/jobs/5463552-software-engineers",
+    "url": "https://wellfound.com/jobs/5463552-software-engineer",
     "internship": false,
     "discipline": "software engineering",
     "found": "2026-12-31",
@@ -472,17 +419,6 @@
   },
   {
     "source": "LinkedIn",
-    "title": "Junior Embedded Engineer – Hardware & Firmware",
-    "company": "GSA Electronic India Pvt. Ltd.",
-    "location": "New Delhi, India",
-    "url": "https://in.linkedin.com/jobs/view/junior-engineer-at-gsa-electronic-india-pvt-ltd-4505296364",
-    "internship": false,
-    "discipline": "electronics engineering",
-    "found": "2027-01-01",
-    "expires": "2027-01-08T00:00:00+05:30"
-  },
-  {
-    "source": "LinkedIn",
     "title": "Electrical Engineering Internship",
     "company": "Advit Ventures",
     "location": "Delhi and Gurgaon, India",
@@ -509,17 +445,6 @@
     "company": "PNT Robotics",
     "location": "Mumbai, Maharashtra, India",
     "url": "https://in.linkedin.com/jobs/view/mechanical-engineer-at-pnt-robotics-4499528814",
-    "internship": false,
-    "discipline": "mechanical engineering",
-    "found": "2027-01-01",
-    "expires": "2027-01-08T00:00:00+05:30"
-  },
-  {
-    "source": "LinkedIn",
-    "title": "Mechanical Engineer",
-    "company": "Sulzer",
-    "location": "Navi Mumbai, Maharashtra, India",
-    "url": "https://in.linkedin.com/jobs/view/mechanical-engineer-at-sulzer-4498679676",
     "internship": false,
     "discipline": "mechanical engineering",
     "found": "2027-01-01",
@@ -832,5 +757,291 @@
     "discipline": "software engineering",
     "found": "2027-01-01",
     "expires": "2027-01-08T00:00:00+05:30"
+  },
+  {
+    "source": "LinkedIn",
+    "title": "Fresher Electrical Engineer",
+    "company": "Mohan Power Infrastructure Private Limited",
+    "location": "Tamil Nadu, India",
+    "url": "https://in.linkedin.com/jobs/view/fresher-electrical-engineer-at-mohan-power-infrastructure-private-limited-4506286754",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "LinkedIn",
+    "title": "Trainee - Engineer (Mechanical, Mechatronics)",
+    "company": "RIM India Private Limited",
+    "location": "Bengaluru North, Karnataka, India",
+    "url": "https://in.linkedin.com/jobs/view/trainee-engineer-mechanical-mechatronics-at-rim-india-private-limited-4505345952",
+    "internship": false,
+    "discipline": "mechanical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "LinkedIn",
+    "title": "Mechanical Design & Product Development Intern",
+    "company": "Fusing Electronix Pvt Ltd",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://in.linkedin.com/jobs/view/mechanical-design-product-development-intern-at-fusing-electronix-pvt-ltd-4504729714",
+    "internship": true,
+    "discipline": "mechanical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "LinkedIn",
+    "title": "Civil Engineer Trainee",
+    "company": "Quantum ProjectInfra Pvt. Ltd.",
+    "location": "Lonavala, Maharashtra, India",
+    "url": "https://in.linkedin.com/jobs/view/civil-engineer-trainee-at-quantum-projectinfra-pvt-ltd-4505724254",
+    "internship": false,
+    "discipline": "civil engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "Full Stack Development Internship",
+    "company": "CipherSchools",
+    "location": "Delhi, Gurgaon, Chandigarh, Noida or Mohali, India",
+    "url": "https://wellfound.com/jobs/5434416-full-stack-development-internship-clone",
+    "internship": true,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "Software Development Intern",
+    "company": "Atomcrest",
+    "location": "Ahmedabad, India",
+    "url": "https://wellfound.com/jobs/5389698-founder-s-office-intern-clone",
+    "internship": true,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "SDE Intern (Full-Stack)",
+    "company": "Velosta",
+    "location": "Remote, India",
+    "url": "https://wellfound.com/jobs/5431586-sde-intern-full-stack",
+    "internship": true,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "AI Research Engineer",
+    "company": "Intempt Technologies",
+    "location": "Remote, India",
+    "url": "https://wellfound.com/jobs/5465397-ai-research-engineer",
+    "internship": false,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "Custom Software Engineer",
+    "company": "People Connexions",
+    "location": "Bengaluru (Hybrid), India",
+    "url": "https://wellfound.com/jobs/5464518-custom-software-engineer",
+    "internship": false,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Wellfound",
+    "title": "Java Software Engineer Intern",
+    "company": "Ideactra Technologies",
+    "location": "Remote (New Delhi), India",
+    "url": "https://wellfound.com/jobs/5465388-java-software-engineer-intern",
+    "internship": true,
+    "discipline": "software engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Unstop",
+    "title": "Chemical Engineering Intern",
+    "company": "Honeywell Technologies",
+    "location": "Bangalore, India",
+    "url": "https://api.unstop.com/internships/chemical-engineering-internship--1870554",
+    "internship": true,
+    "discipline": "chemical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Indeed",
+    "title": "Overhead Lines Engineering Specialist - India",
+    "company": "COWI",
+    "location": "Chennai or Gurgaon, India",
+    "url": "https://in.indeed.com/viewjob?jk=b8cb30337253451a",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-03T23:59:59+05:30"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Electronics Engineer - Intern",
+    "company": "Pendios Technologies Pvt Ltd",
+    "location": "Bengaluru, India",
+    "url": "https://www.glassdoor.co.in/job-listing/electronics-engineer-intern-pendios-technologies-pvt-ltd-JV_IC2940587_KO0,27_KE28,56.htm?jl=1010364400463",
+    "internship": true,
+    "discipline": "electronics engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Fresher Electronics/Electrical Engineer",
+    "company": "Swastik Electronics Testing Centre (OPC) Pvt. Ltd.",
+    "location": "Ghaziabad, Uttar Pradesh, India",
+    "url": "https://www.glassdoor.co.in/job-listing/fresher-electronics-electrical-engineer-swastik-electronics-testing-centre-pvt-ltd-JV_IC2835065_KO0,39_KE40,82.htm?jl=1010366658740",
+    "internship": false,
+    "discipline": "electronics engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Junior Electrical Engineer",
+    "company": "Anto Global India Pvt. Ltd.",
+    "location": "Singaperumal Koil, Chengalpattu, Tamil Nadu, India",
+    "url": "https://www.glassdoor.co.in/job-listing/junior-electrical-engineer-anto-global-india-pvt-ltd-JV_IC2833209_KO0,26_KE27,52.htm?jl=1010366202176",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Graduate / Diploma Engineer Trainee",
+    "company": "REBS Lubrication India Private Limited",
+    "location": "Vasai East, Maharashtra, India",
+    "url": "https://www.glassdoor.co.in/job-listing/graduate-diploma-engineer-trainee-rebs-lubrication-india-private-limited-JV_IC2933388_KO0,33_KE34,72.htm?jl=1010366698096",
+    "internship": false,
+    "discipline": "electrical and electronics engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Glassdoor",
+    "title": "Graduate Engineering Trainee (GET)",
+    "company": "Global Reclaim Rubber Private Limited",
+    "location": "Bhubaneswar, Odisha, India",
+    "url": "https://www.glassdoor.co.in/job-listing/graduate-engineering-trainee-get-global-reclaim-rubber-private-limited-JV_IC4469444_KO0,32_KE33,70.htm?jl=1010364133553",
+    "internship": false,
+    "discipline": "mechanical and electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "In-Process Quality Engineer - Small & Medium Power Transformer",
+    "company": "Hitachi Energy",
+    "location": "Vadodara, Gujarat, India",
+    "url": "https://www.foundit.in/job/in-process-quality-engineer-small-medium-power-transformer-hitachi-energy-vadodara-70511506",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Graduate Engineering Trainee",
+    "company": "Hitachi Energy",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://www.foundit.in/job/graduate-engineering-trainee-hitachi-energy-bengaluru-bangalore-70511509",
+    "internship": false,
+    "discipline": "power engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Field Service Engineering Trainee",
+    "company": "Hitachi Energy",
+    "location": "Maneja, Gujarat, India",
+    "url": "https://www.foundit.in/job/field-service-engineering-trainee-hitachi-energy-india-70511505",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Primary Design Engineer - Gas Insulated Switchgear",
+    "company": "Hitachi Energy",
+    "location": "Chennai, Tamil Nadu, India",
+    "url": "https://www.foundit.in/job/primary-design-engineer-gas-insulated-switchgear-hitachi-energy-chennai-70496902",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Civil Engineer Level I",
+    "company": "Worley Parsons",
+    "location": "Chennai, India",
+    "url": "https://www.foundit.in/job/civil-engineer-level-i-worley-parsons-chennai-70515588",
+    "internship": false,
+    "discipline": "civil engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Electrical Designer Level I",
+    "company": "Worley Parsons",
+    "location": "Vadodara, India",
+    "url": "https://www.foundit.in/job/electrical-designer-level-i-worley-parsons-vadodara-70479418",
+    "internship": false,
+    "discipline": "electrical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "BIM Engineer - Concrete and Drywall",
+    "company": "Turner Construction Company",
+    "location": "Bengaluru, India",
+    "url": "https://www.foundit.in/job/bim-engineer-concrete-and-drywall-turner-construction-company-bengaluru-bangalore-70504126",
+    "internship": false,
+    "discipline": "civil engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Senior Design Engineer",
+    "company": "Marmon Technologies India Pvt Ltd",
+    "location": "India",
+    "url": "https://www.foundit.in/job/senior-design-engineer-marmon-technologies-india-pvt-ltd-india-70453247",
+    "internship": false,
+    "discipline": "mechanical engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
+  },
+  {
+    "source": "Foundit",
+    "title": "Senior Structural Engineer",
+    "company": "McDermott International, Ltd",
+    "location": "Gurugram, India",
+    "url": "https://www.foundit.in/job/senior-structural-engineer-mcdermott-international-ltd-gurgaon-gurugram-70479310",
+    "internship": false,
+    "discipline": "civil engineering",
+    "found": "2027-01-02",
+    "expires": "2027-01-09T00:00:00+05:30"
   }
 ]
